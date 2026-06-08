@@ -1,4 +1,4 @@
-# 💫 About Me:
+# Hi 👋, I'm Kaustubh Gupta 🎯 Aspiring Data Analyst | Business Analyst | Analytics Enthusiast
 🔭 I’m currently working on<br>Data Analytics, Business Intelligence, SQL, Python, Power BI, and Cloud Monitoring projects.<br><br>👯 I’m looking to collaborate on<br>Open-source Data Analytics, Business Intelligence, Dashboard Development, and Automation projects.<br><br>🤝 I’m looking for help with<br>Advanced SQL, Data Engineering concepts, Cloud Technologies, and Production Monitoring Systems.<br><br>🌱 I’m currently learning<br>Python, SQL, Power BI, Excel, Statistics, AWS, Grafana, and System Reliability Engineering (SRE).<br><br>💬 Ask me about<br>Data Analytics, Business Analysis, SQL, Excel, Power BI, Python, Dashboarding, and CAT Preparation.<br><br>⚡ Fun fact<br>I enjoy turning raw data into meaningful insights and solving business problems through analytics.
 
 
