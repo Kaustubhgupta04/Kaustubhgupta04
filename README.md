@@ -1,5 +1,5 @@
 # Hi 👋, I'm Kaustubh Gupta 🎯 Aspiring Data Analyst | Business Analyst | Analytics Enthusiast
-Proficient in \textbf{Data Visualization, Reporting, Dashboard Development,} and \textbf{Insight Analysis}, backed by a \textbf{Electronics and Communication Engineering} background. Skilled in \textbf{SQL, Microsoft Excel, Power BI, Tableau} and \textbf{Alteryx} with hands-on experience in data analysis and business intelligence. Possess strong analytical, problem-solving, and decision-making abilities, complemented by a continuous learning mindset and a proactive approach to delivering data-driven solutions.
+Proficient in Data Visualization, Reporting, Dashboard Development, and Insight Analysis, backed by a Electronics and Communication Engineering background. Skilled in SQL, Microsoft Excel, Power BI, Tableau and Alteryx with hands-on experience in data analysis and business intelligence. Possess strong analytical, problem-solving, and decision-making abilities, complemented by a continuous learning mindset and a proactive approach to delivering data-driven solutions.
 
 
 ## 🌐 Socials:
